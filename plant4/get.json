@@ -1,0 +1,81 @@
+{
+    "d": {
+        "__metadata": {
+            "id": "0dbb8ff2-daad-4604-9569-a3621a9626b1",
+            "uri": "https://datamaxservices.sharepoint.com/sites/KeefeServiceNow/_api/Web/Lists(guid'133aafa2-aa95-4fc0-b0fc-b7c27833496e')/Items(7)",
+            "etag": "\"1\"",
+            "type": "SP.Data.Field_x0020_ServiceListItem"
+        },
+        "SNowSYSID": null,
+        "Title": "Quick Peek",
+        "Status": "COMPLETED",
+        "Ticket_x0020__x0023_": "INC0208705",
+        "IS_x0020_THIS_x0020_A_x0020_REVI": "NO",
+        "Sites0Id": 1172,
+        "Site_x0020_Contact": "Donnie Denton \t817-999-5649",
+        "Target_x0020_Service_x0020_Date_": "2019-04-08T15:00:00Z",
+        "OData__x200b_Service_x0020_Date_x002f_": "2019-04-08T21:00:00Z",
+        "Location_x0020_of_x0020_Device": "Lobby correctional 2 & 3",
+        "Background_x0020_Check_x0020_Req": "No - No clearance required",
+        "Clearance_x0020__x002d__x0020_Sp": "Call Helpdesk",
+        "Requested_x0020_Scope_x0020_of_xId": {
+            "__metadata": {
+                "type": "Collection(Edm.Int32)"
+            },
+            "results": [
+                1,
+                2
+            ]
+        },
+        "Replacement_x0020_PartsId": {
+            "__metadata": {
+                "type": "Collection(Edm.Int32)"
+            },
+            "results": []
+        },
+        "Type_x0020_of_x0020_Service_x002": null,
+        "OData__x0031_e_x0029__x0020_DMax_x0020": "Contact Person At Service Location",
+        "SOW_x0020_Details_x0020_or_x0020": "<div class=\"ExternalClassD868CF739583441CB5182C6F39E95455\"><p>​n/a<br></p></div>",
+        "Group_x0020__x0028_KCN_x0020__x0": "ACCESS",
+        "Kiosk_x0020_Type01Id": null,
+        "Workstation_x0020_CPU_x0020_Soft": null,
+        "POD_x0020_Kiosk_x0020_CPU_x0020_": null,
+        "Required_x0020_ToolsId": {
+            "__metadata": {
+                "type": "Collection(Edm.Int32)"
+            },
+            "results": [
+                2
+            ]
+        },
+        "DMax_x0020_Order_x0020__x0023_": "6405032",
+        "Tech_x0020_Scheduled": true,
+        "Tech_x0020_Information": "Ray Upshaw \r\n214-356-5296",
+        "OData__x0031_c_x0029__x0020_Replacemen": "2019-04-09T14:30:00Z",
+        "Tech_x0020_ETA": "2019-04-09T16:00:00Z",
+        "Tech_x0020_Notes": "Issue was resolved but per Keefe if problem persists new cables will be sent. ",
+        "OData__x0031_d_x0029__x0020_DMax_x0020": "Justin",
+        "Tech_x0020_Completed": true,
+        "DataMax_x0020_Tech_x0020_Require": "YES",
+        "Billing_x0020_Rate": "STANDARD",
+        "DMax_x0020_SO_x0023_": "223669",
+        "Order_x0020_Date": "2019-04-08T15:00:00Z",
+        "TaxKeyword": {
+            "__metadata": {
+                "type": "Collection(SP.Taxonomy.TaxonomyFieldValue)"
+            },
+            "results": []
+        },
+        "Updated": null,
+        "ID": 7,
+        "ContentTypeId": "0x010053E46A7E5E00B14D88E911CD2CD8B6C2",
+        "Modified": "2019-08-19T16:10:47Z",
+        "Created": "2019-08-19T16:10:47Z",
+        "AuthorId": 8,
+        "EditorId": 8,
+        "OData__UIVersionString": "1.0",
+        "Attachments": false,
+        "GUID": "693764fa-1523-4687-a971-2eca7b29cd8d",
+        "ComplianceAssetId": null
+    }
+}

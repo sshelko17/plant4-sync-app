@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+**/node_modules/
+package-lock.json
+**/package-lock.json
+.package-lock.json
+**/.package-lock.json
+
+# Logs
+*.log
+*.txt
+**/*.log
+**/logs/
+.pm2/
+
+# Data files
+*.csv
+
+# Backup files
+*.backup
+
+# Environment
+.env
+.env.local
+
+# Temp
+temp/
+tmp/
+zip/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Serverless
+.serverless/

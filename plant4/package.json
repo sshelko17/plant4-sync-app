@@ -1,0 +1,52 @@
+{
+  "name": "aagrav.io",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@easypost/api": "^5.1.0",
+    "@google-cloud/local-auth": "^2.1.0",
+    "@hubspot/api-client": "^10.0.0",
+    "@woocommerce/woocommerce-rest-api": "^1.0.1",
+    "axios": "^0.24.0",
+    "babel-polyfill": "^6.26.0",
+    "basic-ftp": "^5.0.5",
+    "cors": "^2.8.5",
+    "csv-stringify": "^6.5.2",
+    "csvtojson": "^2.0.10",
+    "dotenv": "^16.4.7",
+    "express": "^4.17.1",
+    "googleapis": "^105.0.0",
+    "install": "^0.13.0",
+    "lodash": "^4.17.21",
+    "mongodb": "^4.1.4",
+    "mongoose": "^6.0.12",
+    "mssql": "^11.0.1",
+    "netsuite-tba-oauth": "^0.8.0",
+    "node-cron": "^3.0.3",
+    "node-fetch": "^3.2.5",
+    "node-stream-zip": "^1.15.0",
+    "npm": "^8.9.0",
+    "oauth": "^0.9.15",
+    "oauth-1.0a": "^1.0.1",
+    "qs": "^6.10.3",
+    "request": "^2.88.2",
+    "serverless-http": "^2.7.0",
+    "shipping-ups": "^1.0.0",
+    "sls": "^0.1.0",
+    "unzipper": "^0.10.14",
+    "woocommerce-api": "^1.5.0",
+    "xlsx": "^0.18.5",
+    "yauzl": "^3.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10",
+    "serverless-domain-manager": "^5.1.5"
+  }
+}

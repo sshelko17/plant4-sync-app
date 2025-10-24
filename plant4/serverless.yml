@@ -1,0 +1,37 @@
+service: aagrav-io
+provider:
+  name: aws
+  runtime: nodejs14.x
+  stage: io
+  region: us-east-1
+  memorySize: 1024
+  
+functions:
+  app:
+    handler: app/app.handler
+    timeout: 800 # optional, in seconds, default is 6
+
+    events: 
+      - http: 
+          path: /
+          method: ANY
+          cors: true
+      - http: 
+          path: /{proxy+}
+          method: ANY
+          cors: true
+
+plugins:
+  - serverless-domain-manager
+package:
+    excludeDevDependencies: true
+    exclude:
+      - .git/**
+      - .vscode/**
+      - venv/**
+custom:
+  customDomain:
+    domainName: www.aagrav-io.com
+    basePath: ''
+    stage: ${self:provider.stage}
+    createRoute53Record: true
